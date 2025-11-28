@@ -1,0 +1,37 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "baseUrl": "./",
+    "outDir": "./dist/out-tsc",
+    "forceConsistentCasingInFileNames": true,
+    "strict": true,
+    "noImplicitOverride": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "sourceMap": true,
+    "declaration": false,
+    "downlevelIteration": true,
+    "experimentalDecorators": true,
+    "moduleResolution": "node",
+    "importHelpers": true,
+    "target": "es2020",
+    "module": "es2020",
+    "lib": [
+      "es2020",
+      "dom"
+    ],
+    "skipLibCheck": true,
+    "esModuleInterop": true, // Bu, bazı eski bağımlılıklarla uyumluluk sağlamak için gerekebilir.
+    "resolveJsonModule": true, // JSON modüllerini import etmek için
+    "strictPropertyInitialization": false // Bu özelliği açarsanız bazı hatalar alabilirsiniz, yanlışlıkla tüm objelerin başlatılmadığı hatalarını engellemek için kapalı bırakabilirsiniz.
+  },
+  "angularCompilerOptions": {
+    "enableI18nLegacyMessageIdFormat": false,
+    "strictInjectionParameters": true,
+    "strictInputAccessModifiers": true,
+    "strictTemplates": true,
+    "fullTemplateTypeCheck": true, // Şablonlardaki tip kontrolünü daha sıkı hale getirir
+    "strictOutputEventTypes": true // Çıktı event türlerini sıkı şekilde kontrol eder
+  }
+}
